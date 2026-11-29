@@ -1,0 +1,9 @@
+# Original photo stays local; the README uses assets/avatar.png
+NEW_DP.jpeg
+_preview/
+# Local tooling, not part of the profile
+.claude/
+.agents/
+skills-lock.json
+# Diagram generator, kept locally
+tools/

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" role="img" aria-labelledby="title">
+<title id="title">uptime: 99.9%</title>
+<path d="M0 35H390M810 35H1200" stroke="#30363D" stroke-width="2"/>
+<text x="600" y="45" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="30" fill="#A0A0A0">uptime: 99.9% ☕</text>
+</svg>
