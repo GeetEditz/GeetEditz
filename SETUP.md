@@ -31,12 +31,12 @@ git push -u origin main
 
 ## 4. Check your profile
 
-Open `https://github.com/GeetEditz`. No GitHub Actions setup is needed.
+Open `https://github.com/GeetEditz`.
 
-## If the streak card doesn't load
+## Contribution graph
 
-It comes from a free public service. Wait and refresh, or delete its
-`<picture>` block from `README.md`.
+`.github/workflows/contribution-graph.yml` draws it daily into the `output`
+branch. To refresh it now: **Actions → Contribution graph → Run workflow**.
 
 ## Changing the photo
 

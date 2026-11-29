@@ -117,12 +117,12 @@ EXPOSE linkedin
 </details>
 
 <details open>
-<summary><b>Observability</b> (total contributions)</summary>
+<summary><b>Contribution Graph</b></summary>
 <br />
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=GeetEditz&hide_current_streak=true&hide_longest_streak=true&background=0D1117&border=30363D&stroke=30363D&ring=F0F0F0&fire=F0F0F0&currStreakNum=F0F0F0&sideNums=F0F0F0&currStreakLabel=F0F0F0&sideLabels=9A9A9A&dates=9A9A9A" />
-    <img src="https://streak-stats.demolab.com/?user=GeetEditz&hide_current_streak=true&hide_longest_streak=true&background=FFFFFF&border=E3E3E3&stroke=E3E3E3&ring=111111&fire=111111&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=666666&dates=666666" alt="Total GitHub contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GeetEditz/GeetEditz/output/contributions-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/GeetEditz/GeetEditz/output/contributions-light.svg" alt="GitHub contribution graph for the last year" />
   </picture>
 </p>
 </details>
