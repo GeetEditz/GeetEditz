@@ -33,11 +33,6 @@ git push -u origin main
 
 Open `https://github.com/GeetEditz`.
 
-## Contribution graph
-
-`.github/workflows/contribution-graph.yml` draws it daily into the `output`
-branch. To refresh it now: **Actions → Contribution graph → Run workflow**.
-
 ## Changing the photo
 
 `assets/avatar.png` is the published image. `NEW_DP.jpeg` is ignored by git.
